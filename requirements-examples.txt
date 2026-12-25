@@ -1,0 +1,2 @@
+# 仅运行 examples/demo_selenium.py 时安装，其他示例使用 requirements.txt。
+selenium==4.55.0

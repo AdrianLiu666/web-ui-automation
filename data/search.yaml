@@ -1,0 +1,5 @@
+# 仅填写公开关键词。选中搜索用例后，每组数据都会提交给百度并出现在测试报告中。
+# submit 可选 click 或 enter，同一关键词和提交方式只写一组。
+- keyword: playwright
+  submit: click
+  expected_text: Playwright
